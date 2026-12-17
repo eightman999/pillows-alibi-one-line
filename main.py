@@ -2,8 +2,9 @@ import os
 import pathlib
 
 LINE = (
-    "In my defence, I held his head all night and not once did he say "
-    "'wake me at seven' - he said 'five more minutes' forty-one times."
+    "Your honour, I am a pillow: I spent all night holding his head up, "
+    "and the only instruction I ever got was 'five more minutes', "
+    "repeated forty-one times."
 )
 
 
